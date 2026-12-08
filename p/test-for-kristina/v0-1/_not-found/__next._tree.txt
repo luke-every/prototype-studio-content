@@ -1,0 +1,3 @@
+:HL["/p/test-for-kristina/v0-1/_next/static/chunks/0ericerdpum52.css","style"]
+:HL["/p/test-for-kristina/v0-1/_next/static/chunks/0vefmwjabkqo_.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"mZQaAjoRSmGUPkX-dRdFF"}
