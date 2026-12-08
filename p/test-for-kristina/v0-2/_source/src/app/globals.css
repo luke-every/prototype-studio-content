@@ -1,0 +1,5 @@
+/* Tokens, fonts, keyframes and utilities come from production's own stylesheet, so there is one source for them.
+   Anything only this prototype needs goes below the import. */
+@import "../../../../every-website-main/src/app/globals.css";
+/* The real components are imported from production, so their class names have to be found there too: without this only the prototype's own files are scanned, and a production component's `h-24` or `aspect-[560/373]` is never generated (its images collapse to nothing). */
+@source "../../../../every-website-main/src";
