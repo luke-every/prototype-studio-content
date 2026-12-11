@@ -1,0 +1,26 @@
+{
+  "screensPage": true,
+  "controls": [
+    {
+      "id": "frame",
+      "label": "Variant",
+      "type": "choice",
+      "default": "original",
+      "variants": true,
+      "options": [
+        {
+          "value": "original",
+          "label": "Original"
+        },
+        {
+          "value": "variant-2",
+          "label": "Variant 2"
+        },
+        {
+          "value": "variant-3",
+          "label": "Variant 3"
+        }
+      ]
+    }
+  ]
+}
