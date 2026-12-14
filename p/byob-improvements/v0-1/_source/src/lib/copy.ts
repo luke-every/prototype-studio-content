@@ -1,0 +1,130 @@
+import { tagged } from "@/lib/studio-copy";
+
+// Every line of words on the page, each written once, so a line is changed in one place and the studio can save an edit to it.
+// TODO(lift): sample copy — replace with the copy from the CMS
+export const COPY = tagged({
+  // The toast that rises from the bottom of the screen after a meal is added to the box.
+  boxToast: {
+    // Small line above the meal's name.
+    added: "Added to your box",
+    // The same line when a meal is taken out.
+    removed: "Removed from your box",
+    // Beside it. {count} is the meals now in the box.
+    boxCount: "{count} meals",
+    // Screen-reader name of the close button.
+    dismiss: "Dismiss",
+    // The sample meal shown when the studio sets the toast to a fixed state.
+    sampleMeal: "Creamy Fricassée",
+    // Card before the first tier. {count} is the meals to go, {percent} the tier's discount.
+    toFirstTier: "Add {count} more for free shipping and {percent}% off",
+    // Card between tiers.
+    toNextTier: "Add {count} more for {percent}% off",
+    // Right of the card's line while between tiers: what the box already gets.
+    // Under each marker on the progress bar. {count} is the tier's meals.
+    tierMeals: "{count} meals",
+    // Under each meal count on the on-page bar. The first tier adds free shipping.
+    tierReward: "{percent}%",
+    tierRewardShipping: "{percent}% + free shipping",
+    // The sticky card's version: every marker says its discount, shipping left out.
+    tierRewardOff: "{percent}% off",
+    // The sticky card's celebration line, under its big icon.
+    discountUnlocked: "{percent}% discount unlocked",
+    // Card when a tier is reached.
+    unlocked: "{percent}% off unlocked",
+    // Under it, when the tier includes free shipping.
+    unlockedFreeShipping: "Free shipping included",
+    // Its own smaller card under the discount one, on reaching the first tier.
+    freeShippingUnlocked: "Free shipping unlocked",
+    // Card once the last tier is passed.
+    maxTitle: "Best price unlocked: {percent}% off",
+    // Under it.
+    maxBody: "{percent}% off every meal",
+  },
+  // The always-on ring or card stuck to the bottom of the screen, showing how close the box is to the next discount.
+  boxProgress: {
+    // Before the first tier. {count} is the meals to go, {percent} the tier's discount.
+    toFirstTier: "Add {count} more for free shipping and {percent}% off",
+    // Between tiers.
+    toNextTier: "Add {count} more for {percent}% off",
+    // When a tier is reached.
+    unlocked: "{percent}% off unlocked",
+    // Under it, when the tier includes free shipping.
+    unlockedFreeShipping: "Free shipping included",
+    // Once the last tier is passed.
+    maxTitle: "Best price unlocked",
+    // Right of the card's line. {count} is the meals in the box.
+    boxCount: "{count} meals",
+  },
+  // The always-on mini cart at the bottom of the screen: slots for the box's meals, where the box is, and messages that stack above it.
+  // The "Improved UI" page title above the filters and categories.
+  allProducts: {
+    title: "Build your box",
+    // Centred above the tier bar in the page: how the discounts work, in plain words.
+    tierTitle: "The more meals you add, the more you save",
+  },
+  miniCart: {
+    // The small title, with the number of meals beside it.
+    title: "Your box",
+    // Beside the title, in secondary text. {count} is the meals in the box.
+    boxCount: "{count} meals",
+    // Button that opens the cart drawer.
+    viewBox: "See box",
+    // The discount the box has now. {percent} is the tier's discount.
+    saving: "Saving {percent}%",
+    // After it, when the tier includes free shipping.
+    savingShipping: "Saving {percent}% · Free shipping",
+    // Between tiers: what the box has, then the push to the next. {percent} is the discount now, {count} the meals to go, {nextPercent} the next discount.
+    savingNext: "Saving {percent}%",
+    pushNext: "{count} more for {nextPercent}%",
+    // On the last tier.
+    savingMax: "Best price · Saving {percent}%",
+    // Before the first tier, the push is to its meals, which bring free shipping and the discount together. {count} is the
+    // meals to go, {percent} the tier's discount. TODO(lift): sample data — the 5.99 € shipping saving comes from the shipping rate.
+    start: "Add {count} more for free shipping + {percent}% off",
+    // An empty slot a tier lands on, in the desktop rail. {percent} is the tier's discount.
+    tierOff: "{percent}% off",
+    tierShipping: "+ Free shipping",
+    // Screen-reader name of the bar toward the first tier. {total} is its meals.
+    progressLabel: "Meals toward {total}",
+    // The free shipping row of the unlock message.
+    shippingUnlocked: "Free shipping unlocked · you save €5.99",
+    // An empty slot, for screen readers. {number} is its place in the box.
+    emptySlot: "Empty slot {number}",
+    // The nudge over the progress bar on the expandable variant. {count} is the meals to go.
+    nudge: "{count} more to go!",
+    // Closes a message above the bar.
+    dismiss: "Dismiss",
+    // The expandable variant: the button that folds the list away again, and the one that opens the cart.
+    hideBox: "Hide",
+    goToCart: "Go to cart",
+    // Screen-reader name of the list of meals.
+    listLabel: "Meals in your box",
+  },
+  // The meal modal opened from a slot of the mini cart: the bar at its foot, and the dialog that asks before a meal leaves the box.
+  boxMeal: {
+    // Screen-reader names of the bar's buttons.
+    remove: "Remove from box",
+    fewer: "Fewer portions",
+    more: "More portions",
+    // Screen-reader label for the number between them. {count} is the portions of this meal.
+    portions: "{count} portions",
+    // The confirm dialog. {title} is the meal.
+    confirmTitle: "Are you sure?",
+    confirmBody: "{title} will be removed from your box.",
+    confirmRemove: "Remove",
+    confirmKeep: "Cancel",
+    // The same dialog when the removal would take the box below a tier: just what is lost. {percent} is the tier's discount.
+    tierDropBody: "You'll lose your {percent}% off.",
+    tierDropBodyShipping: "You'll lose free shipping and your {percent}% off.",
+  },
+  // The filter sheet's foot.
+  filterSheet: {
+    // The primary button. {count} is the recipes the chosen filters leave.
+    show: "Show {count} recipes",
+    clear: "Clear",
+  },
+  images: {
+    // The sample meal's picture, for the fixed states.
+    sampleMeal: "https://cdn.shopify.com/s/files/1/0228/6528/1104/files/2026-03-24_Every27230.jpg?v=1777022964",
+  },
+});
