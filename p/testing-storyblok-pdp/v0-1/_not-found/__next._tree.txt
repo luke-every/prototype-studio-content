@@ -1,0 +1,3 @@
+:HL["/p/testing-storyblok-pdp/v0-1/_next/static/chunks/0j530n4716jr7.css","style"]
+:HL["/p/testing-storyblok-pdp/v0-1/_next/static/chunks/0f233zdezm1kq.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"mUb-SYHj4G_3WW-bUewde"}
