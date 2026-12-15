@@ -1,0 +1,72 @@
+"use client";
+
+import { useState, type ReactNode } from "react";
+import { ChevronDownIcon } from "@/components/icons";
+import { COPY } from "@/lib/copy";
+import { fillCopy } from "@/lib/fillCopy";
+import type { Tier } from "@/lib/byob-tiers";
+
+type Props = {
+  count: number;
+  current: Tier | undefined;
+  next: Tier | undefined;
+  /** Left out for a heading whose button is somewhere else, such as the rail's at the bottom of its card. */
+  onView?: () => void;
+  /** The rail has room for the button on its own row. */
+  stacked?: boolean;
+  /** Something to the left of the title, such as the stack of recipe pictures. */
+  leading?: ReactNode;
+  /** Replaces "View box" when the button does something else, such as folding a list away. */
+  buttonLabel?: string;
+  /** For a button that opens and closes a region. */
+  expanded?: boolean;
+  controls?: string;
+};
+
+/**
+ * The top of the mini cart: the title with the number of meals in the box beside it, the discount the box has now under it (a standing
+ * statement, not the unlock message) and, far right, a chevron that opens and closes the box. What is left to the
+ * next tier is the message above the card's job. The meal count and the saving share one size, and the heading looks the same open or shut.
+ * New: nothing in every-website does this.
+ */
+export function MiniCartHeading({ count, current, next, onView, stacked = false, leading, buttonLabel, expanded, controls }: Props) {
+  const copy = COPY.miniCart;
+  // What the box has (green), under the title once a tier is reached
+  const saving = current ? fillCopy(next ? copy.savingNext : copy.savingMax, { percent: current.percent }) : "";
+  // Keeps its words while it folds away
+  const [kept, setKept] = useState<string>(saving);
+  if (saving && saving !== kept) setKept(saving);
+  const button = onView ? (
+    <button
+      type="button"
+      aria-label={buttonLabel ?? copy.viewBox}
+      aria-expanded={expanded}
+      aria-controls={controls}
+      onClick={onView}
+      className="-mr-3 flex size-10 shrink-0 cursor-pointer items-center justify-center rounded-full text-dark transition-colors hover:bg-dark/6"
+    >
+      <ChevronDownIcon size={12} className={`transition-transform duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none ${expanded ? "rotate-180" : ""}`} />
+    </button>
+  ) : null;
+  return (
+    <div>
+    <div className={`flex ${leading ? "items-center" : "items-start"} justify-between gap-3`}>
+      <div className="flex min-w-0 items-center gap-2">
+        {leading ? <div className="w-12 shrink-0">{leading}</div> : null}
+        <div className="min-w-0">
+          {/* 16 on the mobile bar, 18 in the desktop rail */}
+          <div className="flex items-baseline gap-2">
+            <h2 className={`${stacked ? "text-2xl" : "text-base"} font-medium text-dark`}>{copy.title}</h2>
+            <p className="text-sm text-dark/70">{fillCopy(copy.boxCount, { count })}</p>
+          </div>
+          {/* Folds open under the title when a tier is reached */}
+          <div aria-hidden={!saving} className={`grid transition-[grid-template-rows,opacity] duration-300 ease-out motion-reduce:transition-none ${saving ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}>
+            <p className="-mt-0.5 min-h-0 overflow-hidden text-sm text-savings-green">{kept}</p>
+          </div>
+        </div>
+      </div>
+      {button}
+    </div>
+    </div>
+  );
+}

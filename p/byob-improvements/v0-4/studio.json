@@ -1,0 +1,59 @@
+{
+  "screensPage": false,
+  "controls": [
+    {
+      "id": "variant",
+      "label": "Variant",
+      "type": "choice",
+      "default": "mini-cart-list",
+      "variants": true,
+      "options": [
+        { "value": "current", "label": "Current (nothing added)" },
+        { "value": "tier-bar", "label": "Tier bar on the page" },
+        { "value": "tier-bar-top", "label": "Tier bar, sticky at top" },
+        { "value": "mini-cart-list", "label": "Mini cart" }
+      ]
+    },
+    { "id": "stickyNav", "label": "Sticky nav", "type": "toggle", "default": false },
+    { "id": "improvedUI", "label": "Improved UI", "type": "toggle", "default": true },
+    {
+      "id": "boxLayout",
+      "label": "Desktop box layout",
+      "type": "choice",
+      "default": "list",
+      "options": [
+        { "value": "grid", "label": "Grid of slots" },
+        { "value": "list", "label": "List of meals" }
+      ]
+    },
+    {
+      "id": "toastState",
+      "label": "Box state",
+      "type": "choice",
+      "default": "live",
+      "options": [
+        { "value": "live", "label": "Live (add meals)" },
+        { "value": "empty", "label": "0 meals" },
+        { "value": "start", "label": "7 meals" },
+        { "value": "tier10", "label": "10 meals: tier reached" },
+        { "value": "progress", "label": "12 meals: between tiers" },
+        { "value": "tier15", "label": "15 meals: tier reached" },
+        { "value": "max", "label": "27 meals: best price" }
+      ]
+    }
+  ],
+  "flow": {
+    "screens": [
+      { "id": "tierbar-empty", "name": "Tier bar: empty box", "params": { "variant": "tier-bar", "toastState": "empty" } },
+      { "id": "tierbar-start", "name": "Tier bar: 7 meals", "params": { "variant": "tier-bar", "toastState": "start" } },
+      { "id": "tierbar-progress", "name": "Tier bar: 12 meals", "params": { "variant": "tier-bar", "toastState": "progress" } },
+      { "id": "tierbartop-start", "name": "Tier bar, sticky at top: 7 meals", "params": { "variant": "tier-bar-top", "toastState": "start" } },
+      { "id": "tierbartop-progress", "name": "Tier bar, sticky at top: 12 meals", "params": { "variant": "tier-bar-top", "toastState": "progress" } },
+      { "id": "tierbar-max", "name": "Tier bar: 27 meals", "params": { "variant": "tier-bar", "toastState": "max" } },
+      { "id": "minilist-collapsed", "name": "Mini cart: collapsed, 7 meals", "params": { "stickyNav": "off", "variant": "mini-cart-list", "toastState": "start" } },
+      { "id": "minilist-open", "name": "Mini cart: expanded", "params": { "stickyNav": "off", "variant": "mini-cart-list", "toastState": "start", "sheet": "box" } },
+      { "id": "filter-sheet", "name": "Filter sheet", "params": { "variant": "mini-cart-list", "toastState": "start", "sheet": "filter" } },
+      { "id": "minilist-tier10", "name": "Mini cart: 10 meals, message above", "params": { "stickyNav": "off", "variant": "mini-cart-list", "toastState": "tier10" } }
+    ]
+  }
+}
