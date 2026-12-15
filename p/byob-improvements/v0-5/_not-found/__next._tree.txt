@@ -1,0 +1,3 @@
+:HL["/p/byob-improvements/v0-5/_next/static/chunks/0yfj2fkt16201.css","style"]
+:HL["/p/byob-improvements/v0-5/_next/static/chunks/1bw7b2aqxufq5.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"xF9BSyHiky9qO9MO_4DK8"}

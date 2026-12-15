@@ -1,0 +1,20 @@
+1:"$Sreact.fragment"
+2:I[78078,["/p/byob-improvements/v0-5/_next/static/chunks/12l90_okt5d0k.js","/p/byob-improvements/v0-5/_next/static/chunks/3n8a33gqzcpm4.js","/p/byob-improvements/v0-5/_next/static/chunks/3wr_fseosek3p.js","/p/byob-improvements/v0-5/_next/static/chunks/1w71u84vy3hm2.js","/p/byob-improvements/v0-5/_next/static/chunks/1h-yarcg_f3st.js","/p/byob-improvements/v0-5/_next/static/chunks/2mxttty6h6y14.js","/p/byob-improvements/v0-5/_next/static/chunks/25pr9t4thutlz.js","/p/byob-improvements/v0-5/_next/static/chunks/3otqys_chep_9.js","/p/byob-improvements/v0-5/_next/static/chunks/1ccuz9t9ewkbw.js"],""]
+3:I[92592,["/p/byob-improvements/v0-5/_next/static/chunks/12l90_okt5d0k.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+8:I[92592,["/p/byob-improvements/v0-5/_next/static/chunks/12l90_okt5d0k.js"],"ViewportBoundary"]
+9:I[92592,["/p/byob-improvements/v0-5/_next/static/chunks/12l90_okt5d0k.js"],"MetadataBoundary"]
+b:I[4544,["/p/byob-improvements/v0-5/_next/static/chunks/12l90_okt5d0k.js"],"default"]
+c:I[72341,["/p/byob-improvements/v0-5/_next/static/chunks/12l90_okt5d0k.js"],"default"]
+7:X
+e:X
+e:C
+0:{"buildId":"xF9BSyHiky9qO9MO_4DK8","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"data-studio-loc":"src/app/[locale]/checkout/page.tsx:7:6","className":"mx-auto flex min-h-[60vh] max-w-md flex-col items-center justify-center gap-4 px-6 text-center","children":[["$","h1",null,{"data-studio-loc":"src/app/[locale]/checkout/page.tsx:8:8","className":"font-serif text-3xl","children":"Checkout"}],["$","p",null,{"data-studio-loc":"src/app/[locale]/checkout/page.tsx:9:8","className":"text-sm opacity-70","children":"Shopify's checkout opens here on the site."}],["$","$L2",null,{"data-studio-loc":"src/app/[locale]/checkout/page.tsx:10:8","href":"/en/collections/all-products","className":"underline","children":"Back to the meals"}]]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":"$@6","staleTime":"$7","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L8",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L9",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Every prototype"}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"isPartial":"$@a","staleTime":"$7","varyParams":null},{"rsc":["$","$1","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}]}]]}],"isPartial":"$@d","staleTime":"$7","varyParams":"$e"}],"isUpgradeableISRFallback":false,"a":"$@f","rootVaryParams":null,"needsRuntimeRequest":"$@10"}
+5:null
+10:true
+7:300
+7:C
+f:0
+a:"$undefined"
+d:"$undefined"
+6:"$undefined"
