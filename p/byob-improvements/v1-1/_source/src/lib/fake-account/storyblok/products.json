@@ -1,0 +1,1282 @@
+[
+ {
+  "uuid": "d26d899e-b4a5-4eb2-8720-ce29b1943023",
+  "slug": "creamy-fricassee",
+  "name": "Creamy Fricassée",
+  "content": {
+   "image": {
+    "id": null,
+    "alt": "Creamy Fricassée",
+    "filename": "https://cdn.shopify.com/s/files/1/0228/6528/1104/files/2026-03-24_Every27230.jpg?v=1777022964",
+    "fieldtype": "asset",
+    "is_external_url": true
+   },
+   "label": "Source of Protein",
+   "images": [],
+   "serving": "1",
+   "product_weight": "450",
+   "stock_status_ch": "",
+   "stock_status_da": "",
+   "label_background": "",
+   "stock_status_bnl": "",
+   "stock_status_dev": "",
+   "short_description": "Creamy fricassee with rice & planted.pulled",
+   "shopify_product_ch": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/10827648205146",
+      "sku": "F4125Z",
+      "name": "Creamy Fricassée",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0738/0382/5472/files/2026-03-24Every27230_x140.jpg?v=1776762328",
+      "handle": "creamy-fricassee",
+      "variants": false,
+      "description": ""
+     },
+     {
+      "id": "gid://shopify/Product/11012813979994",
+      "sku": "F4125Z",
+      "name": "Creamy Fricassée",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0738/0382/5472/files/2026-03-24Every27230_x140.jpg?v=1776762328",
+      "handle": "creamy-fricassee-1",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_da": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/11833474810124",
+      "sku": "F4125Z",
+      "name": "Creamy Fricassée",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0228/6528/1104/files/2026-03-24_Every27230_x140.jpg?v=1777022964",
+      "handle": "creamy-fricassee",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_bnl": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/10763720753489",
+      "sku": "F4125Z",
+      "name": "Creamy Fricassée",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0625/6404/0943/files/2026-03-24_Every27236_x140.jpg?v=1776764319",
+      "handle": "creamy-fricassee",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_dev": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/15775001248118",
+      "name": "Creamy Fricassée",
+      "image": "https://cdn.shopify.com/s/files/1/0582/0429/1226/files/2026-03-24_Every27236.jpg?v=1781252636",
+      "handle": "creamy-fricassee"
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   }
+  }
+ },
+ {
+  "uuid": "39ce6e1e-6d53-4fe2-9269-27c0c7f1c722",
+  "slug": "lemon-zucchini-gnocchi",
+  "name": "Lemon Zucchini Gnocchi",
+  "content": {
+   "image": {
+    "id": null,
+    "alt": "Lemon Zucchini Gnocchi",
+    "filename": "https://cdn.shopify.com/s/files/1/0228/6528/1104/files/2026-03-24_Every27212.jpg?v=1777022803",
+    "fieldtype": "asset",
+    "is_external_url": true
+   },
+   "label": "Source of Protein",
+   "images": [],
+   "serving": "1",
+   "product_weight": "450",
+   "stock_status_ch": "",
+   "stock_status_da": "",
+   "label_background": "",
+   "stock_status_bnl": "",
+   "stock_status_dev": "",
+   "short_description": "Lemon gnocchi with zucchini & mushrooms",
+   "shopify_product_ch": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/10827667079514",
+      "sku": "F4124Z",
+      "name": "Lemon Zucchini Gnocchi",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0738/0382/5472/files/2026-03-24Every27196_x140.jpg?v=1776762560",
+      "handle": "lemon-zucchini-gnocchi",
+      "variants": false,
+      "description": ""
+     },
+     {
+      "id": "gid://shopify/Product/11012814078298",
+      "sku": "F4124Z",
+      "name": "Lemon Zucchini Gnocchi",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0738/0382/5472/files/2026-03-24Every27196_x140.jpg?v=1776762560",
+      "handle": "lemon-zucchini-gnocchi-1",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_da": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/11833474416908",
+      "sku": "F4124Z",
+      "name": "Lemon Zucchini Gnocchi",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0228/6528/1104/files/2026-03-24_Every27212_x140.jpg?v=1777022803",
+      "handle": "lemon-zucchini-gnocchi",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_bnl": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/10763735138641",
+      "sku": "F4124Z",
+      "name": "Lemon Zucchini Gnocchi",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0625/6404/0943/files/2026-03-24Every27196_x140.jpg?v=1776764519",
+      "handle": "lemon-zucchini-gnocchi",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_dev": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/15775001117046",
+      "name": "Lemon Zucchini Gnocchi",
+      "image": "https://cdn.shopify.com/s/files/1/0582/0429/1226/files/2026-03-24Every27196.jpg?v=1781252632",
+      "handle": "lemon-zucchini-gnocchi"
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   }
+  }
+ },
+ {
+  "uuid": "4f479dc4-703a-4f77-9d85-12dd7c929775",
+  "slug": "sesame-fried-rice",
+  "name": "Sesame Fried Rice",
+  "content": {
+   "image": {
+    "id": 203332172972128,
+    "alt": "",
+    "name": "",
+    "focus": "",
+    "title": "",
+    "source": "",
+    "filename": "https://a.storyblok.com/f/291086118523370/2000x2000/c94c9e3b8a/sesame-fried-rice-en.jpg",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+     "size": "2000x2000"
+    },
+    "is_external_url": false
+   },
+   "label": "Source of Fiber",
+   "images": [
+    {
+     "id": 203332172972128,
+     "alt": "",
+     "name": "",
+     "focus": "",
+     "title": "",
+     "source": "",
+     "filename": "https://a.storyblok.com/f/291086118523370/2000x2000/c94c9e3b8a/sesame-fried-rice-en.jpg",
+     "copyright": "",
+     "fieldtype": "asset",
+     "meta_data": {
+      "size": "2000x2000"
+     }
+    }
+   ],
+   "serving": "1",
+   "product_weight": "400",
+   "stock_status_ch": "",
+   "stock_status_da": "",
+   "label_background": "",
+   "stock_status_bnl": "",
+   "stock_status_dev": "",
+   "short_description": "Sesame rice with veggies & nutty crunch",
+   "shopify_product_ch": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/10827630281050",
+      "sku": "F6000Z",
+      "name": "Sesame Fried Rice",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0738/0382/5472/files/1_8_x140.jpg?v=1776762103",
+      "handle": "sesame-fried-rice",
+      "variants": false,
+      "description": ""
+     },
+     {
+      "id": "gid://shopify/Product/11012813848922",
+      "sku": "F6000Z",
+      "name": "Sesame Fried Rice",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0738/0382/5472/files/1_8_x140.jpg?v=1776762103",
+      "handle": "sesame-fried-rice-1",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_da": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/11824565584140",
+      "sku": "F6000Z",
+      "name": "Sesame Fried Rice",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0228/6528/1104/files/1_8_x140.jpg?v=1777022535",
+      "handle": "sesame-fried-rice",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_bnl": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/10763695063377",
+      "sku": "F6000Z",
+      "name": "Sesame Fried Rice",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0625/6404/0943/files/3_5_x140.jpg?v=1776764129",
+      "handle": "sesame-fried-rice",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_dev": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/15775001346422",
+      "sku": "F6000Z",
+      "name": "Sesame Fried Rice",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0582/0429/1226/files/3_5_x140.jpg?v=1781252639",
+      "handle": "sesame-fried-rice",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   }
+  }
+ },
+ {
+  "uuid": "6f21c3ba-2136-49c6-abc8-39015c547c8f",
+  "slug": "creamy-paprika-pasta",
+  "name": "Creamy Paprika Pasta",
+  "content": {
+   "image": {
+    "id": null,
+    "alt": "Creamy Paprika Pasta",
+    "filename": "https://cdn.shopify.com/s/files/1/0228/6528/1104/files/2026-03-24Every27162.jpg?v=1777022892",
+    "fieldtype": "asset",
+    "is_external_url": true
+   },
+   "label": "Source of Protein",
+   "images": [],
+   "serving": "1",
+   "product_weight": "450",
+   "stock_status_ch": "",
+   "stock_status_da": "",
+   "label_background": "",
+   "stock_status_bnl": "",
+   "stock_status_dev": "",
+   "short_description": "Creamy paprika pasta with plant-based protein",
+   "shopify_product_ch": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/10827658232154",
+      "sku": "F4123Z",
+      "name": "Creamy Paprika Pasta",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0738/0382/5472/files/2026-03-24Every27162_x140.jpg?v=1776762456",
+      "handle": "creamy-paprika-pasta",
+      "variants": false,
+      "description": ""
+     },
+     {
+      "id": "gid://shopify/Product/11012814012762",
+      "sku": "F4123Z",
+      "name": "Creamy Paprika Pasta",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0738/0382/5472/files/2026-03-24Every27162_x140.jpg?v=1776762456",
+      "handle": "creamy-paprika-pasta-1",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_da": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/11833474711820",
+      "sku": "F4123Z",
+      "name": "Creamy Paprika Pasta",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0228/6528/1104/files/2026-03-24Every27162_x140.jpg?v=1777022892",
+      "handle": "creamy-paprika-pasta",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_bnl": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/10763727274321",
+      "sku": "F4123Z",
+      "name": "Creamy Paprika Pasta",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0625/6404/0943/files/2026-03-24Every27162_x140.jpg?v=1776764394",
+      "handle": "creamy-paprika-pasta",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_dev": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/15775001182582",
+      "name": "Creamy Paprika Pasta",
+      "image": "https://cdn.shopify.com/s/files/1/0582/0429/1226/files/2026-03-24Every27162.jpg?v=1781252634",
+      "handle": "creamy-paprika-pasta"
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   }
+  }
+ },
+ {
+  "uuid": "4d6a254b-b7be-411a-bbda-77031311cecc",
+  "slug": "red-pesto-gnocchi",
+  "name": "Red Pesto Gnocchi",
+  "content": {
+   "image": {
+    "id": 190914438951346,
+    "alt": "",
+    "name": "",
+    "focus": "",
+    "title": "",
+    "source": "",
+    "filename": "https://a.storyblok.com/f/291086118523370/2000x2000/cae495c20d/en-red-pest-gnocchi.png",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+     "alt": "",
+     "title": "",
+     "source": "",
+     "copyright": ""
+    },
+    "is_external_url": false
+   },
+   "label": "Source of Fiber",
+   "images": [],
+   "serving": "1",
+   "product_weight": "400",
+   "stock_status_ch": "",
+   "stock_status_da": "",
+   "label_background": "",
+   "stock_status_bnl": "",
+   "stock_status_dev": "",
+   "short_description": "Gnocchi with red pesto & cashew crunch",
+   "shopify_product_ch": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/10827640832346",
+      "sku": "F6001Z",
+      "name": "Red Pesto Gnocchi",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0738/0382/5472/files/DE_Red_Pest_Gnocchi_x140.png?v=1778082918",
+      "handle": "red-pesto-gnocchi",
+      "variants": false,
+      "description": ""
+     },
+     {
+      "id": "gid://shopify/Product/11012813914458",
+      "sku": "F6001Z",
+      "name": "Red Pesto Gnocchi",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0738/0382/5472/files/DE_Red_Pest_Gnocchi_x140.png?v=1778082918",
+      "handle": "red-pesto-gnocchi-1",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_da": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/11824567451916",
+      "sku": "F6001Z",
+      "name": "Red Pesto Gnocchi",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0228/6528/1104/files/DERedPestGnocchi_x140.png?v=1778082778",
+      "handle": "red-pesto-gnocchi",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_bnl": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/10763715445073",
+      "sku": "F6001Z",
+      "name": "Red Pesto Gnocchi",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0625/6404/0943/files/NLRedPestGnocchi_x140.png?v=1778082967",
+      "handle": "red-pesto-gnocchi",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_dev": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/15775001280886",
+      "name": "Red Pesto Gnocchi",
+      "image": "https://cdn.shopify.com/s/files/1/0582/0429/1226/files/NLRedPestGnocchi.png?v=1781252638",
+      "handle": "red-pesto-gnocchi"
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   }
+  }
+ },
+ {
+  "uuid": "04581a06-f695-4d59-8fed-9df2074d624b",
+  "slug": "lemongrass-thai-ragout",
+  "name": "Lemongrass Thai Ragout",
+  "content": {
+   "image": {
+    "id": 163642911389708,
+    "alt": "Lemongrass Thai Ragout",
+    "filename": "https://a.storyblok.com/f/291086118523370/0x0/33799db57d/1_5.jpg",
+    "fieldtype": "asset",
+    "is_external_url": false
+   },
+   "label": "Source of Fiber",
+   "images": [
+    {
+     "id": 203597585202780,
+     "alt": "",
+     "name": "",
+     "focus": "",
+     "title": "",
+     "source": "",
+     "filename": "https://a.storyblok.com/f/291086118523370/2000x2000/857085e081/lemongrass-thai-ragout-en.jpg",
+     "copyright": "",
+     "fieldtype": "asset",
+     "meta_data": {
+      "size": "2000x2000"
+     }
+    }
+   ],
+   "product_weight": "500",
+   "stock_status_ch": "",
+   "stock_status_da": "",
+   "label_background": "",
+   "stock_status_bnl": "",
+   "stock_status_dev": "",
+   "short_description": "Lemongrass stew with noodles and Boonian.",
+   "shopify_product_ch": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/10774804169050",
+      "sku": "F5005Z",
+      "name": "Lemongrass Thai Ragout",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0738/0382/5472/files/1_5_c0b1647e-f5d7-4cb8-803d-905b6ac9c360_x140.jpg?v=1772820800",
+      "handle": "lemongrass-thai-ragout",
+      "variants": false,
+      "description": ""
+     },
+     {
+      "id": "gid://shopify/Product/11012813685082",
+      "sku": "F5005Z",
+      "name": "Lemongrass Thai Ragout",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0738/0382/5472/files/1_5_c0b1647e-f5d7-4cb8-803d-905b6ac9c360_x140.jpg?v=1772820800",
+      "handle": "lemongrass-thai-ragout-1",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_da": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/11790797537548",
+      "sku": "F5005Z",
+      "name": "Lemongrass Thai Ragout",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0228/6528/1104/files/1_5_x140.jpg?v=1772810776",
+      "handle": "lemongrass-thai-ragout",
+      "variants": false,
+      "description": "Würziges Thai-Ragout mit Nudeln, Boonian Crumbles und Gemüse wie Zucchini und Karotten. Verfeinert mit einer aromatischen Zitronengras-Paste, Sojasauce, Tomatenmark und einer Vielzahl von Gewürzen – ein frisches, intensives Geschmackserlebnis."
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_bnl": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/10676293108049",
+      "sku": "F5005Z",
+      "name": "Lemongrass Thai Ragout",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0625/6404/0943/files/3_2_x140.jpg?v=1772820458",
+      "handle": "lemongrass-thai-ragout",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_dev": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/15679592071542",
+      "sku": null,
+      "name": "Lemongrass Thai Ragout",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0582/0429/1226/files/1_5_x140.jpg?v=1774968193",
+      "handle": "lemongrass-thai-ragout",
+      "variants": false,
+      "description": "Würziges Thai-Ragout mit Nudeln, Boonian Crumbles und Gemüse wie Zucchini und Karotten. Verfeinert mit einer aromatischen Zitronengras-Paste, Sojasauce, Tomatenmark und einer Vielzahl von Gewürzen – ein frisches, intensives Geschmackserlebnis."
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   }
+  }
+ },
+ {
+  "uuid": "35d4659e-3d05-4e18-8bcb-0002afe44571",
+  "slug": "ginger-glow-shot-bundle",
+  "name": "Ginger Glow Shot Set",
+  "content": {
+   "image": {
+    "id": 205405420757081,
+    "alt": "",
+    "name": "",
+    "focus": "",
+    "title": "",
+    "source": "",
+    "filename": "https://a.storyblok.com/f/291086118523370/2000x2000/1bb9bff7f4/en-ginger-glow-sale.jpg",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+     "size": "2000x2000"
+    },
+    "is_external_url": false
+   },
+   "label": "",
+   "images": [],
+   "product_weight": "350",
+   "stock_status_ch": "",
+   "stock_status_da": "",
+   "label_background": "",
+   "stock_status_bnl": "",
+   "stock_status_dev": "",
+   "short_description": "7 x Spicy slow-juiced ginger with lemon balm and ginseng",
+   "shopify_product_ch": {
+    "items": [],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_da": {
+    "items": [],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_bnl": {
+    "items": [],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_dev": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/15853480444278",
+      "sku": null,
+      "name": "Ginger Glow Shot Set",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0582/0429/1226/files/DE_Ginger_Glow_Sale_7b6a4291-e9fd-4da9-84a8-5ce263f28ad9_x140.jpg?v=1787733200",
+      "handle": "ginger-glow-shot-set",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "label_backgroud_color": ""
+  }
+ },
+ {
+  "uuid": "3d655040-8c61-4648-ad48-860d7064393f",
+  "slug": "lemon-cake-ball",
+  "name": "Lemon Cake Ball",
+  "content": {
+   "image": {
+    "id": null,
+    "alt": "Lemon Cake Ball",
+    "filename": "https://cdn.shopify.com/s/files/1/0228/6528/1104/files/25.png?v=1772121207",
+    "fieldtype": "asset",
+    "is_external_url": true
+   },
+   "label": "Source of Fiber",
+   "images": [],
+   "serving": "1",
+   "product_weight": "25",
+   "stock_status_ch": "",
+   "stock_status_da": "",
+   "label_background": "",
+   "stock_status_bnl": "",
+   "stock_status_dev": "",
+   "short_description": "Lemon ball with vanilla & almonds.",
+   "shopify_product_ch": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/10356501283162",
+      "sku": "F8039Z",
+      "name": "Lemon Cake Ball",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0738/0382/5472/files/25_x140.png?v=1772121975",
+      "handle": "lemon-cake-ball",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_da": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/11617552531724",
+      "sku": "F8039Z",
+      "name": "Lemon Cake Ball",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0228/6528/1104/files/25_x140.png?v=1772121207",
+      "handle": "lemon-cake-ball",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_bnl": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/10310372950353",
+      "sku": "F8039Z",
+      "name": "Lemon Cake Ball",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0625/6404/0943/files/25_x140.png?v=1772121518",
+      "handle": "lemon-cake-ball",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_dev": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/15775005737334",
+      "name": "Lemon Cake Ball",
+      "image": "https://cdn.shopify.com/s/files/1/0582/0429/1226/files/25.png?v=1781252779",
+      "handle": "lemon-cake-ball"
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "label_backgroud_color": "#4e5a2f"
+  }
+ },
+ {
+  "uuid": "405da7b2-8e9d-4700-a3e3-1d0d959fb394",
+  "slug": "golden-roots-shot-bundle",
+  "name": "Golden Roots Shot Set",
+  "content": {
+   "image": {
+    "id": 193377298227599,
+    "alt": "",
+    "name": "",
+    "focus": "",
+    "title": "",
+    "source": "",
+    "filename": "https://a.storyblok.com/f/291086118523370/2000x2000/b1eb536c2e/en-golden-roots-sale.jpg",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {},
+    "is_external_url": false
+   },
+   "label": "",
+   "images": [],
+   "product_weight": "350",
+   "stock_status_ch": "",
+   "stock_status_da": "",
+   "label_background": "",
+   "stock_status_bnl": "",
+   "stock_status_dev": "",
+   "short_description": "7 x Slow-juiced turmeric shot with citrus and honey",
+   "shopify_product_ch": {
+    "items": [],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_da": {
+    "items": [],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_bnl": "",
+   "shopify_product_dev": "",
+   "label_backgroud_color": ""
+  }
+ },
+ {
+  "uuid": "432ab7e0-67ac-4972-9f2d-1ac87490606b",
+  "slug": "pitaya-smoothie",
+  "name": "Pitaya Mango Smoothie",
+  "content": {
+   "image": {
+    "id": null,
+    "alt": "Pitaya Mango Smoothie",
+    "filename": "https://cdn.shopify.com/s/files/1/0228/6528/1104/files/15_1b962d90-4230-4e0e-8523-76622454a42e.png?v=1771940966",
+    "fieldtype": "asset",
+    "is_external_url": true
+   },
+   "label": "Source of Fiber",
+   "images": [],
+   "serving": "1",
+   "product_weight": "184",
+   "stock_status_ch": "",
+   "stock_status_da": "",
+   "label_background": "#BFC072",
+   "stock_status_bnl": "",
+   "stock_status_dev": "",
+   "short_description": "Exotic pitaya and creamy coconut",
+   "shopify_product_ch": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/10628883677530",
+      "sku": "F8014Z",
+      "name": "Pitaya Mango Smoothie",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0738/0382/5472/files/15_e74c5cba-03a3-415d-a3f1-9b187786dd56_x140.png?v=1771942906",
+      "handle": "pitaya-mango-smoothie",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_da": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/8803530047756",
+      "sku": "F8014Z",
+      "name": "Pitaya Mango Smoothie",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0228/6528/1104/files/15_1b962d90-4230-4e0e-8523-76622454a42e_x140.png?v=1771940966",
+      "handle": "pitaya-smoothie",
+      "variants": false,
+      "description": "Erlebe die exotischen Aromen von roter Drachenfrucht, Mango und cremiger Kokosmilch, perfekt gesüßt mit Datteln."
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_bnl": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/9765556158801",
+      "sku": "F8014Z",
+      "name": "Pitaya Mango Smoothie",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0625/6404/0943/files/15_x140.png?v=1771944162",
+      "handle": "pitaya-smoothie",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_dev": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/15775009145206",
+      "sku": "F8014Z",
+      "name": "Pitaya Mango Smoothie",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0582/0429/1226/files/15_x140.png?v=1781252893",
+      "handle": "pitaya-smoothie",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   }
+  }
+ },
+ {
+  "uuid": "6f191fca-2ef0-42be-ae81-e42eac36100c",
+  "slug": "pistachio-pecan-granola",
+  "name": "Pistachio Pecan Granola",
+  "content": {
+   "image": {
+    "id": null,
+    "alt": "Pistachio Pecan Granola",
+    "filename": "https://cdn.shopify.com/s/files/1/0228/6528/1104/files/12_328872d5-d22d-4612-af32-3f89896207d2.png?v=1768920062",
+    "fieldtype": "asset",
+    "is_external_url": true
+   },
+   "label": "High Fiber",
+   "images": [],
+   "serving": "8",
+   "product_weight": "350",
+   "stock_status_ch": "",
+   "stock_status_da": "",
+   "label_background": "#BFC072",
+   "stock_status_bnl": "",
+   "stock_status_dev": "",
+   "short_description": "Baked granola with pistachios & nuts.",
+   "shopify_product_ch": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/10579141394778",
+      "sku": "F8055Z",
+      "name": "Pistachio Pecan Granola",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0738/0382/5472/files/12_x140.png?v=1768921224",
+      "handle": "pistachio-pecan-granola",
+      "variants": false,
+      "description": "Gebackenes Granola mit sanft gerösteten Pistazien, Pekannüssen und Cashews, hergestellt in einer kleinen Manufaktur. Dattelpaste, wertvolle Saaten, schwarzer Sesam und Vanille sorgen für einen nussigen, fein süßen und knusprigen Geschmack – ein hochwertiger Genussmoment zum Frühstück oder als Snack."
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_da": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/11710534123788",
+      "sku": "F8055Z",
+      "name": "Pistachio Pecan Granola",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0228/6528/1104/files/12_328872d5-d22d-4612-af32-3f89896207d2_x140.png?v=1768920062",
+      "handle": "pistachio-pecan-granola",
+      "variants": false,
+      "description": "Gebackenes Granola mit sanft gerösteten Pistazien, Pekannüssen und Cashews, hergestellt in einer kleinen Manufaktur. Dattelpaste, wertvolle Saaten, schwarzer Sesam und Vanille sorgen für einen nussigen, fein süßen und knusprigen Geschmack – ein hochwertiger Genussmoment zum Frühstück oder als Snack."
+     },
+     {
+      "id": "gid://shopify/Product/16573908517132",
+      "sku": "F8055Z",
+      "name": "Pistachio Pecan Granola",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0228/6528/1104/files/12_328872d5-d22d-4612-af32-3f89896207d2_x140.png?v=1768920062",
+      "handle": "pistachio-pecan-granola-1",
+      "variants": false,
+      "description": "Gebackenes Granola mit sanft gerösteten Pistazien, Pekannüssen und Cashews, hergestellt in einer kleinen Manufaktur. Dattelpaste, wertvolle Saaten, schwarzer Sesam und Vanille sorgen für einen nussigen, fein süßen und knusprigen Geschmack – ein hochwertiger Genussmoment zum Frühstück oder als Snack."
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_bnl": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/10522893582673",
+      "sku": "F8055Z",
+      "name": "Pistachio Pecan Granola",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0625/6404/0943/files/12_1a3bf00e-f813-412c-b41f-af8432c0c507_x140.png?v=1768921345",
+      "handle": "pistachio-pecan-granola",
+      "variants": false,
+      "description": "Gebackenes Granola mit sanft gerösteten Pistazien, Pekannüssen und Cashews, hergestellt in einer kleinen Manufaktur. Dattelpaste, wertvolle Saaten, schwarzer Sesam und Vanille sorgen für einen nussigen, fein süßen und knusprigen Geschmack – ein hochwertiger Genussmoment zum Frühstück oder als Snack."
+     },
+     {
+      "id": "gid://shopify/Product/11074522415441",
+      "sku": "F8055Z",
+      "name": "Pistachio Pecan Granola",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0625/6404/0943/files/12_1a3bf00e-f813-412c-b41f-af8432c0c507_x140.png?v=1768921345",
+      "handle": "pistachio-pecan-granola-1",
+      "variants": false,
+      "description": "Gebackenes Granola mit sanft gerösteten Pistazien, Pekannüssen und Cashews, hergestellt in einer kleinen Manufaktur. Dattelpaste, wertvolle Saaten, schwarzer Sesam und Vanille sorgen für einen nussigen, fein süßen und knusprigen Geschmack – ein hochwertiger Genussmoment zum Frühstück oder als Snack."
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_dev": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/15886702346614",
+      "sku": "F8055Z",
+      "name": "Pistachio Pecan Granola",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0582/0429/1226/files/12_1a3bf00e-f813-412c-b41f-af8432c0c507_x140.png?v=1781252717",
+      "handle": "pistachio-pecan-granola-copy",
+      "variants": false,
+      "description": "Gebackenes Granola mit sanft gerösteten Pistazien, Pekannüssen und Cashews, hergestellt in einer kleinen Manufaktur. Dattelpaste, wertvolle Saaten, schwarzer Sesam und Vanille sorgen für einen nussigen, fein süßen und knusprigen Geschmack – ein hochwertiger Genussmoment zum Frühstück oder als Snack."
+     },
+     {
+      "id": "gid://shopify/Product/15775003672950",
+      "sku": "F8055Z",
+      "name": "Pistachio Pecan Granola",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0582/0429/1226/files/12_1a3bf00e-f813-412c-b41f-af8432c0c507_x140.png?v=1781252717",
+      "handle": "pistachio-pecan-granola",
+      "variants": false,
+      "description": "Gebackenes Granola mit sanft gerösteten Pistazien, Pekannüssen und Cashews, hergestellt in einer kleinen Manufaktur. Dattelpaste, wertvolle Saaten, schwarzer Sesam und Vanille sorgen für einen nussigen, fein süßen und knusprigen Geschmack – ein hochwertiger Genussmoment zum Frühstück oder als Snack."
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   }
+  }
+ },
+ {
+  "uuid": "8cd6b5e2-9b05-40f3-8237-3728b204f82c",
+  "slug": "berry-boost-shot-bundle",
+  "name": "Berry Boost Shot Set",
+  "content": {
+   "image": {
+    "id": 205396471182841,
+    "alt": "",
+    "name": "",
+    "focus": "",
+    "title": "",
+    "source": "",
+    "filename": "https://a.storyblok.com/f/291086118523370/2000x2000/d557780ee4/en-berry-roots-sale.jpg",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+     "size": "2000x2000"
+    },
+    "is_external_url": false
+   },
+   "label": "",
+   "images": [],
+   "product_weight": "350",
+   "stock_status_ch": "",
+   "stock_status_da": "",
+   "label_background": "",
+   "stock_status_bnl": "",
+   "stock_status_dev": "",
+   "short_description": "7 x Slow-juiced berries with pomegranate & spices",
+   "shopify_product_ch": {
+    "items": [],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_da": {
+    "items": [],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_bnl": {
+    "items": [],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_dev": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/15922189369718",
+      "sku": null,
+      "name": "Berry Boost Shot Set",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0582/0429/1226/files/Screenshot2026-10-07at2.48.33PM_x140.png?v=1791452323",
+      "handle": "berry-boost-shot-set",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   }
+  }
+ },
+ {
+  "uuid": "8d1abf66-3097-4b9f-9b82-61f4da3557db",
+  "slug": "red-berry-porridge",
+  "name": "Red Berry Porridge",
+  "content": {
+   "image": {
+    "id": 193715329797271,
+    "alt": "",
+    "name": "",
+    "focus": "",
+    "title": "",
+    "source": "",
+    "filename": "https://a.storyblok.com/f/291086118523370/3000x3002/996b9c2c92/red-berry-porridge.png",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {},
+    "is_external_url": false
+   },
+   "label": "High Protein",
+   "images": [
+    {
+     "id": 193715329797271,
+     "alt": "",
+     "name": "",
+     "focus": "",
+     "title": "",
+     "source": "",
+     "filename": "https://a.storyblok.com/f/291086118523370/3000x3002/996b9c2c92/red-berry-porridge.png",
+     "copyright": "",
+     "fieldtype": "asset",
+     "meta_data": {}
+    },
+    {
+     "id": 195923360242270,
+     "alt": "",
+     "name": "",
+     "focus": "",
+     "title": "",
+     "source": "",
+     "filename": "https://a.storyblok.com/f/291086118523370/1600x1600/9e39e6907e/red-berry-porridge.jpg",
+     "copyright": "",
+     "fieldtype": "asset",
+     "meta_data": {}
+    },
+    {
+     "id": 195923360094812,
+     "alt": "",
+     "name": "",
+     "focus": "",
+     "title": "",
+     "source": "",
+     "filename": "https://a.storyblok.com/f/291086118523370/1600x1600/ca8534c3b2/red-berry-porridge.jpg",
+     "copyright": "",
+     "fieldtype": "asset",
+     "meta_data": {}
+    },
+    {
+     "id": 195923360143965,
+     "alt": "",
+     "name": "",
+     "focus": "",
+     "title": "",
+     "source": "",
+     "filename": "https://a.storyblok.com/f/291086118523370/1600x1600/f58978ceec/red-berry-porridge.jpg",
+     "copyright": "",
+     "fieldtype": "asset",
+     "meta_data": {}
+    }
+   ],
+   "serving": "5",
+   "product_weight": "400",
+   "stock_status_ch": "",
+   "stock_status_da": "",
+   "label_background": "#FFD392",
+   "stock_status_bnl": "",
+   "stock_status_dev": "",
+   "short_description": "Fruity overnight oats with raspberries and protein.",
+   "shopify_product_ch": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/10573521944922",
+      "sku": "F8053Z",
+      "name": "Red Berry Porridge",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0738/0382/5472/files/13_c734d0f7-cb2f-4c62-9833-d45c4e0dedae_x140.png?v=1768921203",
+      "handle": "red-berry-porridge",
+      "variants": false,
+      "description": "Berry Porridge ist unsere moderne Version eines Frühstücksklassikers: cremig, fruchtig und proteinreich dank gekeimten Getreiden, Superseeds und echten Beeren. Gefriergetrocknete Beeren sorgen für frische Säure, gekeimter Buchweizen, Quinoa und Sonnenblumenkerne für Crunch und wertvolle Nährstoffe."
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_da": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/11710535696652",
+      "sku": "F8053Z",
+      "name": "Red Berry Porridge",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0228/6528/1104/files/13_3ca6d43e-2967-44e3-88d3-76e582e1346d_x140.png?v=1768920214",
+      "handle": "red-berry-porridge",
+      "variants": false,
+      "description": "Berry Porridge ist unsere moderne Version eines Frühstücksklassikers: cremig, fruchtig und proteinreich dank gekeimten Getreiden, Superseeds und echten Beeren. Gefriergetrocknete Beeren sorgen für frische Säure, gekeimter Buchweizen, Quinoa und Sonnenblumenkerne für Crunch und wertvolle Nährstoffe."
+     },
+     {
+      "id": "gid://shopify/Product/16578054127884",
+      "sku": "F8053Z",
+      "name": "Red Berry Porridge",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0228/6528/1104/files/13_3ca6d43e-2967-44e3-88d3-76e582e1346d_x140.png?v=1768920214",
+      "handle": "red-berry-porridge-1",
+      "variants": false,
+      "description": "Berry Porridge ist unsere moderne Version eines Frühstücksklassikers: cremig, fruchtig und proteinreich dank gekeimten Getreiden, Superseeds und echten Beeren. Gefriergetrocknete Beeren sorgen für frische Säure, gekeimter Buchweizen, Quinoa und Sonnenblumenkerne für Crunch und wertvolle Nährstoffe."
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_bnl": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/10522892337489",
+      "sku": "F8053Z",
+      "name": "Red Berry Porridge",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0625/6404/0943/files/13_x140.png?v=1768921328",
+      "handle": "red-berry-porridge",
+      "variants": false,
+      "description": "Berry Porridge ist unsere moderne Version eines Frühstücksklassikers: cremig, fruchtig und proteinreich dank gekeimten Getreiden, Superseeds und echten Beeren. Gefriergetrocknete Beeren sorgen für frische Säure, gekeimter Buchweizen, Quinoa und Sonnenblumenkerne für Crunch und wertvolle Nährstoffe."
+     },
+     {
+      "id": "gid://shopify/Product/11074522218833",
+      "sku": "F8053Z",
+      "name": "Red Berry Porridge",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0625/6404/0943/files/13_x140.png?v=1768921328",
+      "handle": "red-berry-porridge-1",
+      "variants": false,
+      "description": "Berry Porridge ist unsere moderne Version eines Frühstücksklassikers: cremig, fruchtig und proteinreich dank gekeimten Getreiden, Superseeds und echten Beeren. Gefriergetrocknete Beeren sorgen für frische Säure, gekeimter Buchweizen, Quinoa und Sonnenblumenkerne für Crunch und wertvolle Nährstoffe."
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_dev": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/15712441336182",
+      "sku": "F8053Z",
+      "name": "Red Berry Porridge",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0582/0429/1226/files/13_x140.png?v=1781252723",
+      "handle": "red-berry-porridge",
+      "variants": false,
+      "description": "Berry Porridge ist unsere moderne Version eines Frühstücksklassikers: cremig, fruchtig und proteinreich dank gekeimten Getreiden, Superseeds und echten Beeren. Gefriergetrocknete Beeren sorgen für frische Säure, gekeimter Buchweizen, Quinoa und Sonnenblumenkerne für Crunch und wertvolle Nährstoffe."
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   }
+  }
+ },
+ {
+  "uuid": "c37e253d-0590-4d7d-ade1-a5d8e0436c60",
+  "slug": "green-garden-shot-bundle",
+  "name": "Green Garden Shot Set",
+  "content": {
+   "image": {
+    "id": 205395784004882,
+    "alt": "",
+    "name": "",
+    "focus": "",
+    "title": "",
+    "source": "",
+    "filename": "https://a.storyblok.com/f/291086118523370/2000x2000/632e31a46f/en-green-garden-sale.jpg",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+     "size": "2000x2000"
+    },
+    "is_external_url": false
+   },
+   "label": "",
+   "images": [],
+   "serving": "1",
+   "product_weight": "350",
+   "stock_status_ch": "",
+   "stock_status_da": "",
+   "label_background": "",
+   "stock_status_bnl": "",
+   "stock_status_dev": "",
+   "short_description": "7 x Herbal slow-juice shot with cucumber and lemon.",
+   "shopify_product_ch": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/10899709788506",
+      "sku": "B0313Z",
+      "name": "Green Garden Shot Bundle",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0738/0382/5472/files/CHGreenGardenSale_x140.jpg?v=1782137957",
+      "handle": "green-garden-shot-bundle",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_da": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/11860452278540",
+      "sku": "B0313Z",
+      "name": "Green Garden Shot Bundle",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0228/6528/1104/files/DEGreenGardenSale_x140.jpg?v=1782206945",
+      "handle": "green-garden-shot-bundle",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_bnl": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/10893879968081",
+      "sku": "B0313Z",
+      "name": "Green Garden Shot Bundle",
+      "type": "product",
+      "image": "https://cdn.shopify.com/s/files/1/0625/6404/0943/files/NLGreenGardenSale_x140.jpg?v=1782137433",
+      "handle": "green-garden-shot-bundle",
+      "variants": false,
+      "description": ""
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "shopify_product_dev": {
+    "items": [
+     {
+      "id": "gid://shopify/Product/16077894910326",
+      "name": "Green Garden Shot Set",
+      "image": "https://cdn.shopify.com/s/files/1/0582/0429/1226/files/DE_Green_Garden_Sale.jpg?v=1796736562",
+      "handle": "green-garden-shot-bundle"
+     }
+    ],
+    "plugin": "sb-shopify-v2"
+   },
+   "label_backgroud_color": ""
+  }
+ }
+]
